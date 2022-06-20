@@ -6,6 +6,6 @@ moveit_setup_assistant_config:
   SRDF:
     relative_path: config/seven_dof_arm.srdf
   CONFIG:
-    author_name: Poon
-    author_email: 571358446@qq.com
-    generated_timestamp: 1650275328
+    author_name: aaaa
+    author_email: aaaa@qq.com
+    generated_timestamp: 1654073780

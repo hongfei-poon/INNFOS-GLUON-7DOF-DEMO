@@ -1,0 +1,11 @@
+moveit_setup_assistant_config:
+  URDF:
+    package: ""
+    relative_path: /home/aaaa/Desktop/five_dof.urdf
+    xacro_args: ""
+  SRDF:
+    relative_path: config/crp09.srdf
+  CONFIG:
+    author_name: aa
+    author_email: 571358@qq.com
+    generated_timestamp: 1655362946

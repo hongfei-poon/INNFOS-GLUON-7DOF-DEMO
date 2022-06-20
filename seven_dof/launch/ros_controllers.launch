@@ -5,7 +5,6 @@
   <rosparam file="$(find seven_dof)/config/ros_controllers.yaml" command="load"/>
 
   <!-- Load the controllers -->
-  <node name="controller_spawner" pkg="controller_manager" type="spawner" respawn="false"
-    output="screen"  args="controller"/>
+  <node name="controller_spawner" pkg="controller_manager" type="spawner" respawn="false"  ns="seven_dof_arm"  output="screen" args="gazebo_ros_control "/>
 
 </launch>
