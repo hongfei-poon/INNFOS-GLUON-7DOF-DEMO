@@ -1,0 +1,8 @@
+prefix=/usr/local
+
+Name: five_dof
+Description: Description of five_dof
+Version: 0.3.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

@@ -1,0 +1,87 @@
+[
+{
+  "directory": "/home/aaaa/manipulator_ws/src/build/gtest/googlemock",
+  "command": "/usr/bin/c++  -DGTEST_CREATE_SHARED_LIBRARY=1 -Dgmock_main_EXPORTS -I/usr/src/googletest/googlemock/include -I/usr/src/googletest/googlemock -I/usr/src/googletest/googletest/include -I/usr/src/googletest/googletest  -g -fPIC    -Wall -Wshadow -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock_main.dir/__/googletest/src/gtest-all.cc.o -c /usr/src/googletest/googletest/src/gtest-all.cc",
+  "file": "/usr/src/googletest/googletest/src/gtest-all.cc"
+},
+{
+  "directory": "/home/aaaa/manipulator_ws/src/build/gtest/googlemock",
+  "command": "/usr/bin/c++  -DGTEST_CREATE_SHARED_LIBRARY=1 -Dgmock_main_EXPORTS -I/usr/src/googletest/googlemock/include -I/usr/src/googletest/googlemock -I/usr/src/googletest/googletest/include -I/usr/src/googletest/googletest  -g -fPIC    -Wall -Wshadow -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock_main.dir/src/gmock-all.cc.o -c /usr/src/googletest/googlemock/src/gmock-all.cc",
+  "file": "/usr/src/googletest/googlemock/src/gmock-all.cc"
+},
+{
+  "directory": "/home/aaaa/manipulator_ws/src/build/gtest/googlemock",
+  "command": "/usr/bin/c++  -DGTEST_CREATE_SHARED_LIBRARY=1 -Dgmock_main_EXPORTS -I/usr/src/googletest/googlemock/include -I/usr/src/googletest/googlemock -I/usr/src/googletest/googletest/include -I/usr/src/googletest/googletest  -g -fPIC    -Wall -Wshadow -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock_main.dir/src/gmock_main.cc.o -c /usr/src/googletest/googlemock/src/gmock_main.cc",
+  "file": "/usr/src/googletest/googlemock/src/gmock_main.cc"
+},
+{
+  "directory": "/home/aaaa/manipulator_ws/src/build/gtest/googlemock",
+  "command": "/usr/bin/c++  -DGTEST_CREATE_SHARED_LIBRARY=1 -Dgmock_EXPORTS -I/usr/src/googletest/googlemock/include -I/usr/src/googletest/googlemock -I/usr/src/googletest/googletest/include -I/usr/src/googletest/googletest  -g -fPIC    -Wall -Wshadow -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock.dir/__/googletest/src/gtest-all.cc.o -c /usr/src/googletest/googletest/src/gtest-all.cc",
+  "file": "/usr/src/googletest/googletest/src/gtest-all.cc"
+},
+{
+  "directory": "/home/aaaa/manipulator_ws/src/build/gtest/googlemock",
+  "command": "/usr/bin/c++  -DGTEST_CREATE_SHARED_LIBRARY=1 -Dgmock_EXPORTS -I/usr/src/googletest/googlemock/include -I/usr/src/googletest/googlemock -I/usr/src/googletest/googletest/include -I/usr/src/googletest/googletest  -g -fPIC    -Wall -Wshadow -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock.dir/src/gmock-all.cc.o -c /usr/src/googletest/googlemock/src/gmock-all.cc",
+  "file": "/usr/src/googletest/googlemock/src/gmock-all.cc"
+},
+{
+  "directory": "/home/aaaa/manipulator_ws/src/build/gtest/googlemock/gtest",
+  "command": "/usr/bin/c++  -DGTEST_CREATE_SHARED_LIBRARY=1 -Dgtest_main_EXPORTS -I/usr/src/googletest/googletest/include -I/usr/src/googletest/googletest  -g -fPIC    -Wall -Wshadow -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest_main.dir/src/gtest_main.cc.o -c /usr/src/googletest/googletest/src/gtest_main.cc",
+  "file": "/usr/src/googletest/googletest/src/gtest_main.cc"
+},
+{
+  "directory": "/home/aaaa/manipulator_ws/src/build/gtest/googlemock/gtest",
+  "command": "/usr/bin/c++  -DGTEST_CREATE_SHARED_LIBRARY=1 -Dgtest_EXPORTS -I/usr/src/googletest/googletest/include -I/usr/src/googletest/googletest  -g -fPIC    -Wall -Wshadow -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest.dir/src/gtest-all.cc.o -c /usr/src/googletest/googletest/src/gtest-all.cc",
+  "file": "/usr/src/googletest/googletest/src/gtest-all.cc"
+},
+{
+  "directory": "/home/aaaa/manipulator_ws/src/build/gluon_planning",
+  "command": "/usr/bin/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"gluon_planning\\\" -I/usr/include/eigen3 -I/home/aaaa/manipulator_ws/src/gluon_planning/include -I/opt/ros/melodic/include -I/opt/ros/melodic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/opt/ros/melodic/share/orocos_kdl/cmake/../../../include  -g   -o CMakeFiles/gluon_planning_node.dir/src/plan.cpp.o -c /home/aaaa/manipulator_ws/src/gluon_planning/src/plan.cpp",
+  "file": "/home/aaaa/manipulator_ws/src/gluon_planning/src/plan.cpp"
+},
+{
+  "directory": "/home/aaaa/manipulator_ws/src/build/ros_gluon/gluon_control",
+  "command": "/usr/bin/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"gluon_control\\\" -I/home/aaaa/manipulator_ws/src/ros_gluon/gluon_control/include -I/home/aaaa/manipulator_ws/src/ros_gluon/gluon_control/include/gluon_control -I/home/aaaa/manipulator_ws/src/ros_gluon/gluon_control/ActuatorController_SDK/sdk/include -I/opt/ros/melodic/include -I/opt/ros/melodic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/opt/ros/melodic/share/orocos_kdl/cmake/../../../include -I/usr/include/eigen3  -g   -o CMakeFiles/gluon_control_node.dir/src/gluon_control_node.cpp.o -c /home/aaaa/manipulator_ws/src/ros_gluon/gluon_control/src/gluon_control_node.cpp",
+  "file": "/home/aaaa/manipulator_ws/src/ros_gluon/gluon_control/src/gluon_control_node.cpp"
+},
+{
+  "directory": "/home/aaaa/manipulator_ws/src/build/ros_gluon/gluon_control",
+  "command": "/usr/bin/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"gluon_control\\\" -I/home/aaaa/manipulator_ws/src/ros_gluon/gluon_control/include -I/home/aaaa/manipulator_ws/src/ros_gluon/gluon_control/include/gluon_control -I/home/aaaa/manipulator_ws/src/ros_gluon/gluon_control/ActuatorController_SDK/sdk/include -I/opt/ros/melodic/include -I/opt/ros/melodic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/opt/ros/melodic/share/orocos_kdl/cmake/../../../include -I/usr/include/eigen3  -g   -o CMakeFiles/gluon_control_node.dir/src/gluon_hw_interface.cpp.o -c /home/aaaa/manipulator_ws/src/ros_gluon/gluon_control/src/gluon_hw_interface.cpp",
+  "file": "/home/aaaa/manipulator_ws/src/ros_gluon/gluon_control/src/gluon_hw_interface.cpp"
+},
+{
+  "directory": "/home/aaaa/manipulator_ws/src/build/ros_gluon/gluon",
+  "command": "/usr/bin/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"gluon\\\" -I/home/aaaa/manipulator_ws/src/ros_gluon/gluon/ActuatorController_SDK/sdk/include -I/opt/ros/melodic/include -I/opt/ros/melodic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/opt/ros/melodic/share/orocos_kdl/cmake/../../../include -I/usr/include/eigen3  -g   -o CMakeFiles/gluon_node.dir/src/gluonControl.cpp.o -c /home/aaaa/manipulator_ws/src/ros_gluon/gluon/src/gluonControl.cpp",
+  "file": "/home/aaaa/manipulator_ws/src/ros_gluon/gluon/src/gluonControl.cpp"
+},
+{
+  "directory": "/home/aaaa/manipulator_ws/src/build/ros_gluon/cm_moveit/examples/move_group_interface",
+  "command": "/usr/bin/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"moveit_tutorials\\\" -I/home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/doc/interactivity/include -I/opt/ros/melodic/include -I/opt/ros/melodic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/opt/ros/melodic/share/orocos_kdl/cmake/../../../include -I/usr/include/eigen3 -I/usr/include/OGRE -I/usr/include/pcl-1.8 -I/usr/include/vtk-6.3 -I/usr/include/freetype2 -I/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi -I/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi/opal/mca/event/libevent2022/libevent -I/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi/opal/mca/event/libevent2022/libevent/include -I/usr/lib/x86_64-linux-gnu/openmpi/include -I/usr/include/python2.7 -I/usr/include/x86_64-linux-gnu -I/usr/include/hdf5/openmpi -I/usr/include/libxml2 -I/usr/include/jsoncpp -I/usr/include/tcl -I/usr/include/ni -I/usr/include/openni2  -g   -std=c++11 -std=c++14 -o CMakeFiles/move_group_interface_tutorial.dir/src/move_group_interface_tutorial.cpp.o -c /home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/examples/move_group_interface/src/move_group_interface_tutorial.cpp",
+  "file": "/home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/examples/move_group_interface/src/move_group_interface_tutorial.cpp"
+},
+{
+  "directory": "/home/aaaa/manipulator_ws/src/build/ros_gluon/cm_moveit/examples/controller_configuration",
+  "command": "/usr/bin/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"moveit_tutorials\\\" -Dcontroller_manager_example_EXPORTS -I/home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/doc/interactivity/include -I/opt/ros/melodic/include -I/opt/ros/melodic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/opt/ros/melodic/share/orocos_kdl/cmake/../../../include -I/usr/include/eigen3 -I/usr/include/OGRE -I/usr/include/pcl-1.8 -I/usr/include/vtk-6.3 -I/usr/include/freetype2 -I/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi -I/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi/opal/mca/event/libevent2022/libevent -I/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi/opal/mca/event/libevent2022/libevent/include -I/usr/lib/x86_64-linux-gnu/openmpi/include -I/usr/include/python2.7 -I/usr/include/x86_64-linux-gnu -I/usr/include/hdf5/openmpi -I/usr/include/libxml2 -I/usr/include/jsoncpp -I/usr/include/tcl -I/usr/include/ni -I/usr/include/openni2  -g -fPIC   -std=c++11 -std=c++14 -o CMakeFiles/controller_manager_example.dir/src/moveit_controller_manager_example.cpp.o -c /home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/examples/controller_configuration/src/moveit_controller_manager_example.cpp",
+  "file": "/home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/examples/controller_configuration/src/moveit_controller_manager_example.cpp"
+},
+{
+  "directory": "/home/aaaa/manipulator_ws/src/build/ros_gluon/cm_moveit/examples/creating_moveit_plugins/lerp_motion_planner",
+  "command": "/usr/bin/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"moveit_tutorials\\\" -I/home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/doc/interactivity/include -I/opt/ros/melodic/include -I/opt/ros/melodic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/opt/ros/melodic/share/orocos_kdl/cmake/../../../include -I/usr/include/eigen3 -I/usr/include/OGRE -I/usr/include/pcl-1.8 -I/usr/include/vtk-6.3 -I/usr/include/freetype2 -I/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi -I/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi/opal/mca/event/libevent2022/libevent -I/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi/opal/mca/event/libevent2022/libevent/include -I/usr/lib/x86_64-linux-gnu/openmpi/include -I/usr/include/python2.7 -I/usr/include/x86_64-linux-gnu -I/usr/include/hdf5/openmpi -I/usr/include/libxml2 -I/usr/include/jsoncpp -I/usr/include/tcl -I/usr/include/ni -I/usr/include/openni2 -I/home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/examples/creating_moveit_plugins/lerp_motion_planner/include  -g   -std=c++11 -std=c++14 -o CMakeFiles/lerp_example.dir/src/lerp_example.cpp.o -c /home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/examples/creating_moveit_plugins/lerp_motion_planner/src/lerp_example.cpp",
+  "file": "/home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/examples/creating_moveit_plugins/lerp_motion_planner/src/lerp_example.cpp"
+},
+{
+  "directory": "/home/aaaa/manipulator_ws/src/build/ros_gluon/cm_moveit/examples/creating_moveit_plugins/lerp_motion_planner",
+  "command": "/usr/bin/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"moveit_tutorials\\\" -Dmoveit_tutorials_EXPORTS -I/home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/doc/interactivity/include -I/opt/ros/melodic/include -I/opt/ros/melodic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/opt/ros/melodic/share/orocos_kdl/cmake/../../../include -I/usr/include/eigen3 -I/usr/include/OGRE -I/usr/include/pcl-1.8 -I/usr/include/vtk-6.3 -I/usr/include/freetype2 -I/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi -I/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi/opal/mca/event/libevent2022/libevent -I/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi/opal/mca/event/libevent2022/libevent/include -I/usr/lib/x86_64-linux-gnu/openmpi/include -I/usr/include/python2.7 -I/usr/include/x86_64-linux-gnu -I/usr/include/hdf5/openmpi -I/usr/include/libxml2 -I/usr/include/jsoncpp -I/usr/include/tcl -I/usr/include/ni -I/usr/include/openni2 -I/home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/examples/creating_moveit_plugins/lerp_motion_planner/include  -g -fPIC   -std=c++11 -std=c++14 -o CMakeFiles/moveit_tutorials.dir/src/lerp_interface.cpp.o -c /home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/examples/creating_moveit_plugins/lerp_motion_planner/src/lerp_interface.cpp",
+  "file": "/home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/examples/creating_moveit_plugins/lerp_motion_planner/src/lerp_interface.cpp"
+},
+{
+  "directory": "/home/aaaa/manipulator_ws/src/build/ros_gluon/cm_moveit/examples/creating_moveit_plugins/lerp_motion_planner",
+  "command": "/usr/bin/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"moveit_tutorials\\\" -Dmoveit_tutorials_EXPORTS -I/home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/doc/interactivity/include -I/opt/ros/melodic/include -I/opt/ros/melodic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/opt/ros/melodic/share/orocos_kdl/cmake/../../../include -I/usr/include/eigen3 -I/usr/include/OGRE -I/usr/include/pcl-1.8 -I/usr/include/vtk-6.3 -I/usr/include/freetype2 -I/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi -I/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi/opal/mca/event/libevent2022/libevent -I/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi/opal/mca/event/libevent2022/libevent/include -I/usr/lib/x86_64-linux-gnu/openmpi/include -I/usr/include/python2.7 -I/usr/include/x86_64-linux-gnu -I/usr/include/hdf5/openmpi -I/usr/include/libxml2 -I/usr/include/jsoncpp -I/usr/include/tcl -I/usr/include/ni -I/usr/include/openni2 -I/home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/examples/creating_moveit_plugins/lerp_motion_planner/include  -g -fPIC   -std=c++11 -std=c++14 -o CMakeFiles/moveit_tutorials.dir/src/lerp_planning_context.cpp.o -c /home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/examples/creating_moveit_plugins/lerp_motion_planner/src/lerp_planning_context.cpp",
+  "file": "/home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/examples/creating_moveit_plugins/lerp_motion_planner/src/lerp_planning_context.cpp"
+},
+{
+  "directory": "/home/aaaa/manipulator_ws/src/build/ros_gluon/cm_moveit/examples/creating_moveit_plugins/lerp_motion_planner",
+  "command": "/usr/bin/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"moveit_tutorials\\\" -Dmoveit_lerp_planner_plugin_EXPORTS -I/home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/doc/interactivity/include -I/opt/ros/melodic/include -I/opt/ros/melodic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/opt/ros/melodic/share/orocos_kdl/cmake/../../../include -I/usr/include/eigen3 -I/usr/include/OGRE -I/usr/include/pcl-1.8 -I/usr/include/vtk-6.3 -I/usr/include/freetype2 -I/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi -I/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi/opal/mca/event/libevent2022/libevent -I/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi/opal/mca/event/libevent2022/libevent/include -I/usr/lib/x86_64-linux-gnu/openmpi/include -I/usr/include/python2.7 -I/usr/include/x86_64-linux-gnu -I/usr/include/hdf5/openmpi -I/usr/include/libxml2 -I/usr/include/jsoncpp -I/usr/include/tcl -I/usr/include/ni -I/usr/include/openni2 -I/home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/examples/creating_moveit_plugins/lerp_motion_planner/include  -g -fPIC   -std=c++11 -std=c++14 -o CMakeFiles/moveit_lerp_planner_plugin.dir/src/lerp_planner_manager.cpp.o -c /home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/examples/creating_moveit_plugins/lerp_motion_planner/src/lerp_planner_manager.cpp",
+  "file": "/home/aaaa/manipulator_ws/src/ros_gluon/cm_moveit/examples/creating_moveit_plugins/lerp_motion_planner/src/lerp_planner_manager.cpp"
+}
+]

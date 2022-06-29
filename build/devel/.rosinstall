@@ -1,0 +1,2 @@
+- setup-file:
+    local-name: /home/aaaa/manipulator_ws/src/build/devel/setup.sh

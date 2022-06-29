@@ -1,0 +1,8 @@
+prefix=/home/aaaa/manipulator_ws/src/build/devel
+
+Name: five_dof
+Description: Description of five_dof
+Version: 0.3.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

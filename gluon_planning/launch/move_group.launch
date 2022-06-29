@@ -45,11 +45,12 @@
   </include>
 
   <!-- Planning Functionality -->
-  <include ns="move_group" file="$(find gluon_planning)/launch/planning_pipeline.launch.xml">
+  <!-- <include ns="move_group" file="$(find gluon_planning)/launch/planning_pipeline.launch.xml">
     <arg name="pipeline" value="$(arg pipeline)" />
     <arg name="capabilities" value="$(arg capabilities)"/>
     <arg name="disable_capabilities" value="$(arg disable_capabilities)"/>
-  </include>
+  </include> -->
+  <node name="gluon_planning_name" pkg="$(find gluon_planning)" type="gluon_planning_name" />
 
   <!-- Trajectory Execution Functionality -->
   <include ns="move_group" file="$(find gluon_planning)/launch/trajectory_execution.launch.xml" if="$(arg allow_trajectory_execution)">
