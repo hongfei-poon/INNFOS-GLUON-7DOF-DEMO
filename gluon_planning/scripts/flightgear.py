@@ -1,5 +1,6 @@
 #!/usr/bin/env python
 # coding: UTF-8
+from cmath import pi
 import rospy
 import socket
 import math
@@ -25,8 +26,20 @@ if __name__ == '__main__':
             pitch = float(revcData[(pitch_inx+2):(pitch_inx+2+5)])
             yaw = float(revcData[(heading_inx+2):(heading_inx+2+3)])
             print(roll,pitch,yaw)
+          
+            if(roll>35):
+                roll=35
+            if(roll<-35):
+                roll=-35
+            if(pitch>35):
+                pitch=35
+            if(pitch<-35):
+                pitch=-35
 
 
+            roll=roll*math.pi/180
+            pitch=pitch*math.pi/180
+            yaw=0
             p=PoseStamped()
             cy = math.cos(yaw * 0.5)
             sy = math.sin(yaw * 0.5)
