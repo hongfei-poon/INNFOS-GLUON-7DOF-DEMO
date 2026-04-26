@@ -1,8 +1,0 @@
-prefix=/usr/local
-
-Name: gluon_planning
-Description: Description of gluon_planning
-Version: 0.3.0
-Cflags: 
-Libs: -L${prefix}/lib 
-Requires: 

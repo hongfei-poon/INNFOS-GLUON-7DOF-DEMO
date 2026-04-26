@@ -1,8 +1,0 @@
-prefix=/home/aaaa/manipulator_ws/src/build/devel
-
-Name: seven_dof
-Description: Description of seven_dof
-Version: 0.3.0
-Cflags: 
-Libs: -L${prefix}/lib 
-Requires: 
